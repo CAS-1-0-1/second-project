@@ -1,0 +1,31 @@
+* {
+    padding: 0%;
+    list-style: none;
+    outline: none;
+    margin: 0;
+    box-sizing: border-box;
+    text text-decoration: none;
+
+}
+
+.banner1 {
+
+    background-image: url(../images/L_coffee.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 1000px;
+    padding: 300px 200px;
+    
+    display: flex;
+    justify-content: center;
+    background-attachment: fixed;
+}
+
+.banner1 p {
+    color: black;
+    font-size: 30px;
+    padding: 40px 40px 0px 600px;
+   
+
+}
